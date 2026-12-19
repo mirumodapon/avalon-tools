@@ -220,7 +220,7 @@ catalogs:
       specifier: ^1.11.13
       version: 1.11.13
     jsdom:
-      specifier: ^31.0.1
+      specifier: ^31.3.0
       version: 31.3.0
     jsqr:
       specifier: ^1.4.0
