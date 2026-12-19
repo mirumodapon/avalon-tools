@@ -2,8 +2,8 @@
   $schema: 'https://docs.renovatebot.com/renovate-schema.json',
   extends: ['config:recommended', ':semanticCommits'],
   timezone: 'Asia/Taipei',
-  schedule: ['after 6pm on friday'],
-  prConcurrentLimit: 5,
+  schedule: ['after 6pm on wednesday'],
+  prConcurrentLimit: 10,
 
   // Update PRs go to chore/deps-update (branched from main), which is merged into main
   // by hand. Renovate does not create this branch; it must exist on the remote.
