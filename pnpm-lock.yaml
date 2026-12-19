@@ -177,8 +177,8 @@ catalogs:
       specifier: ^1.8.0
       version: 1.8.0
     '@tabler/icons-react':
-      specifier: ^3.52.0
-      version: 3.52.0
+      specifier: ^3.59.0
+      version: 3.59.0
     '@tailwindcss/vite':
       specifier: ^4.3.5
       version: 4.3.5
@@ -309,7 +309,7 @@ importers:
         version: link:../../packages/ui
       '@tabler/icons-react':
         specifier: 'catalog:'
-        version: 3.52.0(react@19.3.1)
+        version: 3.59.0(react@19.3.1)
       react:
         specifier: 'catalog:'
         version: 19.3.1
@@ -382,7 +382,7 @@ importers:
         version: link:../../packages/ui
       '@tabler/icons-react':
         specifier: 'catalog:'
-        version: 3.52.0(react@19.3.1)
+        version: 3.59.0(react@19.3.1)
       dexie:
         specifier: 'catalog:'
         version: 4.4.7
@@ -501,7 +501,7 @@ importers:
         version: link:../../packages/ui
       '@tabler/icons-react':
         specifier: 'catalog:'
-        version: 3.52.0(react@19.3.1)
+        version: 3.59.0(react@19.3.1)
       react:
         specifier: 'catalog:'
         version: 19.3.1
@@ -565,7 +565,7 @@ importers:
         version: link:../../packages/ui
       '@tabler/icons-react':
         specifier: 'catalog:'
-        version: 3.52.0(react@19.3.1)
+        version: 3.59.0(react@19.3.1)
       dexie:
         specifier: 'catalog:'
         version: 4.4.7
@@ -665,7 +665,7 @@ importers:
         version: link:../ui
       '@tabler/icons-react':
         specifier: 'catalog:'
-        version: 3.52.0(react@19.3.1)
+        version: 3.59.0(react@19.3.1)
       react:
         specifier: 'catalog:'
         version: 19.3.1
@@ -712,7 +712,7 @@ importers:
         version: link:../tsconfig
       '@tabler/icons-react':
         specifier: 'catalog:'
-        version: 3.52.0(react@19.3.1)
+        version: 3.59.0(react@19.3.1)
       '@types/react':
         specifier: 'catalog:'
         version: 19.3.0
@@ -756,7 +756,7 @@ importers:
         version: link:../tsconfig
       '@tabler/icons-react':
         specifier: 'catalog:'
-        version: 3.52.0(react@19.3.1)
+        version: 3.59.0(react@19.3.1)
 
   packages/storage:
     devDependencies:
@@ -795,7 +795,7 @@ importers:
         version: link:../theme
       '@tabler/icons-react':
         specifier: 'catalog:'
-        version: 3.52.0(react@19.3.1)
+        version: 3.59.0(react@19.3.1)
       react:
         specifier: 'catalog:'
         version: 19.3.1
@@ -2177,13 +2177,13 @@ packages:
   '@shikijs/vscode-textmate@10.1.0':
     resolution: {integrity: sha512-cVBuhDQjBZaNMTwBquYfPydrUP+E3hE6oYGasx8h6ZrODIM7/r+gxLDXdd66oszbrggZHEntdE6j+5gYIVyMWQ==}
 
-  '@tabler/icons-react@3.52.0':
-    resolution: {integrity: sha512-tN22mz4KLVpR+psqu9bAsT4b1IdhKcPGA1fDhyQerIv+8azyowdWzf8e0hWxQSsIxDTfkipGfiL0/uHNmpbvgw==}
+  '@tabler/icons-react@3.59.0':
+    resolution: {integrity: sha512-k/S/Zg63ev0F4OjJba7GmwYizExSORBFmE/iMf5ZJeQa8EycCoMOBWNBL8uxVDqBm2jOTY4qniOoRswVN+Cllw==}
     peerDependencies:
       react: '>= 16'
 
-  '@tabler/icons@3.52.0':
-    resolution: {integrity: sha512-dldKlJNfO/gZnGLcIY0X2EFFKIMGwL/rEvTqglvBgAPFiwj9pZOCN5V3Sf0Gyjq6foX4VQmLdOmsS4w5FdWKAw==}
+  '@tabler/icons@3.59.0':
+    resolution: {integrity: sha512-NKtHK6GgS2Q6ZwG7PuWyW4omrB57EgxfU202OM6SH6HYff176egrf9k990Q9Ccz7FODPfEMMaA+iPqN6jNiM+w==}
 
   '@tailwindcss/node@4.3.5':
     resolution: {integrity: sha512-yT53FzV4ke0cr/BguDxhWMpm5MJu1O2muzk+tKw6lKHjODAsYArBbWwFbJiaksfzFv1tpkO9QHGzmfs1hJT66g==}
@@ -5811,12 +5811,12 @@ snapshots:
 
   '@shikijs/vscode-textmate@10.1.0': {}
 
-  '@tabler/icons-react@3.52.0(react@19.3.1)':
+  '@tabler/icons-react@3.59.0(react@19.3.1)':
     dependencies:
-      '@tabler/icons': 3.52.0
+      '@tabler/icons': 3.59.0
       react: 19.3.1
 
-  '@tabler/icons@3.52.0': {}
+  '@tabler/icons@3.59.0': {}
 
   '@tailwindcss/node@4.3.5':
     dependencies:
