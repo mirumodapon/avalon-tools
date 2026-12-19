@@ -214,7 +214,7 @@ catalogs:
       specifier: ^4.4.7
       version: 4.4.7
     fake-indexeddb:
-      specifier: ^6.2.8
+      specifier: ^6.2.9
       version: 6.2.9
     html-to-image:
       specifier: ^1.11.13
