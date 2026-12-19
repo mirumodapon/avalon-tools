@@ -69,9 +69,14 @@ export function ExportSheet({
   /** The share link, built (compressed) once the link or QR code format is chosen. */
   const [url, setUrl] = useState<string | null>(null)
   const [copied, setCopied] = useState(false)
+  // "Copied" belongs to one link: clear it when the format or game changes.
+  const [copiedFor, setCopiedFor] = useState({ sharing, game })
+  if (copiedFor.sharing !== sharing || copiedFor.game !== game) {
+    setCopiedFor({ sharing, game })
+    setCopied(false)
+  }
 
   useEffect(() => {
-    setCopied(false)
     if (!sharing) return
     let alive = true
     void shareUrl(game).then((u) => alive && setUrl(u))
@@ -85,7 +90,15 @@ export function ExportSheet({
   /** PNG rendered ahead of time on phones: sharing must start right after the tap. */
   const [readyPng, setReadyPng] = useState<Blob | null>(null)
   /** The phone pre-render is in progress. */
-  const [rendering, setRendering] = useState(false)
+  const [rendering, setRendering] = useState(open && savesToPhotos)
+  // Any input that changes the image discards the old render and starts a new one.
+  const pngInputs = [open, savesToPhotos, viewMode, includeRoles, game] as const
+  const [pngFor, setPngFor] = useState(pngInputs)
+  if (pngInputs.some((v, i) => v !== pngFor[i])) {
+    setPngFor(pngInputs)
+    setReadyPng(null)
+    setRendering(open && savesToPhotos)
+  }
   /**
    * While the image is being generated, nothing that changes its look may change:
    * the format, the view mode and whether roles are shown are locked.
@@ -102,12 +115,11 @@ export function ExportSheet({
   }
 
   useEffect(() => {
-    setReadyPng(null)
-    setRendering(false)
     if (!open || !savesToPhotos) return
     let alive = true
-    setRendering(true)
     const frame = requestAnimationFrame(() => {
+      // renderPng reads the rendered preview, which depends on the inputs below.
+      // oxlint-disable-next-line react/exhaustive-effect-dependencies
       renderPng()
         .then(
           (b) => alive && setReadyPng(b),
@@ -119,8 +131,6 @@ export function ExportSheet({
       alive = false
       cancelAnimationFrame(frame)
     }
-    // renderPng reads the rendered preview, which depends on these inputs.
-    // oxlint-disable-next-line react/exhaustive-deps
   }, [open, savesToPhotos, viewMode, includeRoles, game])
 
   async function blob(): Promise<Blob> {
