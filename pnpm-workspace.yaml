@@ -11,7 +11,7 @@ catalog:
   '@tabler/icons-react': '^3.59.0'
   '@tailwindcss/vite': '^4.3.5'
   '@testing-library/react': '^16.3.3'
-  '@types/node': '^26.6.6'
+  '@types/node': '^26.6.12'
   '@types/react': '^19.3.4'
   '@types/react-dom': '^19.3.0'
   '@vite-pwa/assets-generator': '^2.0.0'
