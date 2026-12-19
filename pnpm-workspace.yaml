@@ -8,7 +8,7 @@ catalogMode: strict
 
 catalog:
   '@catppuccin/palette': '^1.8.0'
-  '@tabler/icons-react': '^3.52.0'
+  '@tabler/icons-react': '^3.59.0'
   '@tailwindcss/vite': '^4.3.5'
   '@testing-library/react': '^16.3.3'
   '@types/node': '^26.6.6'
