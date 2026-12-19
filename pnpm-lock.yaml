@@ -262,7 +262,7 @@ catalogs:
       specifier: ^5.1.1
       version: 5.1.2
     vue:
-      specifier: ^3.5.45
+      specifier: ^3.5.47
       version: 3.5.48
     workbox-window:
       specifier: ^7.4.1
