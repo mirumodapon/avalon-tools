@@ -1,0 +1,50 @@
+name: Sync dependency branch
+
+# Renovate opens its PRs against chore/deps-update (see .github/renovate.json5)
+# but never creates that branch. Create it from main when it is missing, and
+# merge main into it so update PRs start from current code.
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '0 9 * * 5' # Friday 17:00 Asia/Taipei, before Renovate's 18:00 window
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: deps-branch
+  cancel-in-progress: false
+
+env:
+  BRANCH: chore/deps-update
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Create or update the branch
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if ! git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null; then
+            git push origin "HEAD:refs/heads/$BRANCH"
+            echo "Created $BRANCH from main."
+            exit 0
+          fi
+          git switch -c "$BRANCH" "origin/$BRANCH"
+          if git merge-base --is-ancestor origin/main HEAD; then
+            echo "$BRANCH already contains main."
+            exit 0
+          fi
+          if ! git merge --no-edit origin/main; then
+            echo "::error::main does not merge cleanly into $BRANCH; merge it by hand."
+            exit 1
+          fi
+          git push origin "$BRANCH"
