@@ -1,5 +1,11 @@
 # 更新紀錄
 
+## 2.5.8（2026-12-24）
+
+- 更新相依套件（Vite、Mermaid 13、TypeScript、Vue、Zustand、Tabler Icons、oxc 等），網站功能不變。
+- 使用說明的流程圖配合 Mermaid 13 調整設定，顯示方式不變。
+- 開發環境升級到 Node.js 26.15.1 與 pnpm 12.30；Renovate 改在每週三晚上開更新 PR，PR 會自動檢查格式、lint 與測試。
+
 ## 2.5.7（2026-12-19）
 
 - 更新相依套件（Vite、Vue、Mermaid、jsdom、Tabler Icons 等），網站功能不變。
