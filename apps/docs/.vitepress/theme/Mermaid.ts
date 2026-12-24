@@ -25,7 +25,7 @@ export const Mermaid = defineComponent({
         theme: 'base',
         // mermaid 12 lays flowcharts out with ELK by default; ELK is not bundled (elkStub.ts).
         layout: 'dagre',
-        flowchart: { htmlLabels: false },
+        // Labels are SVG text: mermaid 13 always draws them that way (it dropped htmlLabels).
         // Measured and drawn with the same font, so labels are never clipped.
         fontFamily: getComputedStyle(document.body).fontFamily,
         themeVariables: {
