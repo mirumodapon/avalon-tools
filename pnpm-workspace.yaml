@@ -15,7 +15,7 @@ catalog:
   '@types/react': '^19.3.4'
   '@types/react-dom': '^19.3.0'
   '@vite-pwa/assets-generator': '^2.0.0'
-  '@vitejs/plugin-react': '^6.3.1'
+  '@vitejs/plugin-react': '^6.4.0'
   dexie: '^4.4.7'
   fake-indexeddb: '^6.2.9'
   html-to-image: '^1.11.13'
@@ -29,7 +29,7 @@ catalog:
   react-dom: 19.3.1
   tailwindcss: '^4.3.5'
   typescript: 7.1.2
-  vite: '^8.4.4'
+  vite: '^8.4.5'
   vite-plugin-pwa: '^2.0.0'
   vitepress: 2.0.0-alpha.21
   vitest: '^5.1.2'
