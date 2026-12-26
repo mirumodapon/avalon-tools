@@ -18,7 +18,7 @@ catalog:
   '@vitejs/plugin-react': '^6.4.0'
   dexie: '^4.4.7'
   fake-indexeddb: '^6.2.9'
-  html-to-image: '^1.11.13'
+  html-to-image: '^2.3.3'
   jsdom: '^31.3.0'
   jsqr: '^1.4.0'
   mermaid: '^13.0.0'
