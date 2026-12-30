@@ -217,8 +217,8 @@ catalogs:
       specifier: ^6.2.9
       version: 6.2.9
     html-to-image:
-      specifier: ^1.11.13
-      version: 1.11.13
+      specifier: ^2.3.22
+      version: 2.3.71
     jsdom:
       specifier: ^31.3.0
       version: 31.3.0
@@ -581,7 +581,7 @@ importers:
         version: 4.4.7
       html-to-image:
         specifier: 'catalog:'
-        version: 1.11.13
+        version: 2.3.71
       jsqr:
         specifier: 'catalog:'
         version: 1.4.0
@@ -3275,8 +3275,8 @@ packages:
     resolution: {integrity: sha512-UikN5yr7xsCDAq87Or5or0PAlD3HJJOKVzM05az588WnpDJ4Ux7a2A53Qi6gofGg2/EtvF/H4hCi/TXfCW4Y6w==}
     engines: {node: ^22.13.0 || >=24.0.0}
 
-  html-to-image@1.11.13:
-    resolution: {integrity: sha512-cuOPoI7WApyhBElTTb9oqsawRvZ0rHhaHwghRLlTuffoD1B2aDemlCruLeZrUIIdvG7gs9xeELEPm6PhuASqrg==}
+  html-to-image@2.3.71:
+    resolution: {integrity: sha512-wnpoPiUMdesnbXRqA+DKNrYLYB6U8tPB82IAx3vfERJ9LPL63cqXvw/VjynG8LGAuErPyUu+7IUJaS5SOsoWGQ==}
 
   html-void-elements@3.0.0:
     resolution: {integrity: sha512-bEqo66MRXsUGxWHV5IP0PUiAWwoEjba4VCzg0LjFJBpchPaTfyfCKTG6bc5F8ucKec3q5y6qOdGyYTSBEvhCrg==}
@@ -6544,7 +6544,7 @@ snapshots:
     transitivePeerDependencies:
       - '@noble/hashes'
 
-  html-to-image@1.11.13: {}
+  html-to-image@2.3.71: {}
 
   html-void-elements@3.0.0: {}
 
