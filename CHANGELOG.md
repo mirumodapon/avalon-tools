@@ -1,5 +1,10 @@
 # 更新紀錄
 
+## 2.5.9（2026-12-30）
+
+- 更新相依套件（遊戲紀錄匯出 PNG 用的 html-to-image 升到 2.x、Vite、Tabler Icons），網站功能不變。
+- 開發環境升級到 pnpm 12.31。
+
 ## 2.5.8（2026-12-24）
 
 - 更新相依套件（Vite、Mermaid 13、TypeScript、Vue、Zustand、Tabler Icons、oxc 等），網站功能不變。
